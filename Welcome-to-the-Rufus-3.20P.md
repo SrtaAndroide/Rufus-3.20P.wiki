@@ -1,4 +1,4 @@
-Welcome to the Rufus-3.20P wiki!
+Welcome to the Rufus-3.20P
 
 Enlace de pagina oficial de rufus, par crear un usb de arranque o llave externa de booteo.
 
